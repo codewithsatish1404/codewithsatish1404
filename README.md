@@ -1,42 +1,49 @@
-# 👋 Hi, I'm Satish Jadhav
+# 👋 Hi, I’m Satish Jadhav
 
-💻 Full Stack Developer | Angular · React.js · Node.js · Express.js · MongoDB  
-🎯 3+ years of experience building production-grade full-stack web applications  
-🚀 Available for Hire — Actively seeking Full Stack / MEAN Stack Developer roles
+**Full Stack Developer** | Angular · React · Node.js · Express · PostgreSQL · MySQL · MongoDB
+
+💼 Currently building government web portals at **Lodha SIT Pvt. Ltd.**<br>
+🎯 Nearly 4 years of experience building production web applications
 
 ---
 
 ## 🚀 Tech Stack
 
-- **Frontend:** Angular, React.js, TypeScript, JavaScript, RxJS, NgRx, Bootstrap, HTML5, SCSS  
-- **Backend:** Node.js, Express.js, REST API Design, JWT Authentication, RBAC  
-- **Database:** MongoDB, MySQL  
-- **Testing:** Jest, Vitest, SuperTest, Playwright  
-- **DevOps:** Git, GitHub Actions, Nginx, CI/CD Pipeline  
-- **Tools:** Postman, VS Code, Cursor AI, Claude AI
+- **Frontend:** Angular, React, TypeScript, JavaScript, RxJS, NgRx, Tailwind CSS, Bootstrap, HTML5, SCSS
+- **Backend:** Node.js, Express.js, REST APIs, JWT, RBAC
+- **Database:** PostgreSQL, MySQL, MongoDB
+- **Testing:** Jest, Vitest, SuperTest, Playwright
+- **DevOps:** Git, GitHub Actions, CI/CD, Nginx, Render
+- **Tools:** Postman, VS Code, Cursor, Claude
 
 ---
 
 ## 🌟 Featured Projects
 
-### 🏠 Real Estate Marketplace (Rent N Sale)
-**MEAN Stack** — Angular, Express.js, Node.js, MongoDB  
-Full-stack real estate marketplace with Admin, Vendor, and Customer dashboards for listing, search, rental, and purchase workflows. Reduced average API response time by **28%** through backend query optimization, with Google Maps and Firebase Storage integration for property discovery and media management.  
-🔗 *[Repo link]*
+### 🩺 TrueNotchMedTech
+`Angular SSR` `Node.js` `Express.js` `Neon PostgreSQL`
 
-### 🏢 B2B Marketplace Platform (Business For Sale)
-**MEAN Stack** — Angular, Express.js, Node.js, MongoDB  
-Full-stack B2B marketplace enabling secure buyer/seller workflows across 9–10 business categories, with advanced search and filtering. Improved marketplace search and backend efficiency by **32%** through query optimization.  
-🔗 *[Repo link]*
+Website for a medical-device regulatory and quality consultancy, with enquiry capture and an admin dashboard. Deployed to production with a custom domain, SSL and SEO.
+
+🔗 [Live site](https://www.truenotchmedtech.com) · [Code](https://github.com/codewithsatish1404/TrueNotchMedTech)
+
+### 🏠 Rent N Sale: Real Estate Marketplace
+`Angular` `Node.js` `Express.js` `MongoDB`
+
+Property listing, search, rental and purchase workflows with Admin, Vendor and Customer dashboards, Google Maps and Firebase Storage. Cut average API response time by **28%** through query optimisation.
+
+### 🏢 Business For Sale: B2B Marketplace
+`Angular` `Node.js` `Express.js` `MongoDB`
+
+Secure buyer and seller workflows across 9–10 business categories, with advanced search and filtering. Improved search and backend efficiency by **32%** through query optimisation.
 
 ---
 
-## 📫 Let's Connect
+## 📫 Let’s Connect
 
-- 💼 LinkedIn: [linkedin.com/in/satish-jadhav-4105691a1](https://www.linkedin.com/in/satish-jadhav-4105691a1/)  
-- 📧 Email: satishjadhav3784@gmail.com  
-- 🔗 Portfolio: *(coming soon)*
+- 💼 [LinkedIn](https://www.linkedin.com/in/satish-jadhav-4105691a1/)
+- 📧 [satishjadhav3784@gmail.com](mailto:satishjadhav3784@gmail.com)
 
 ---
 
-_"Code. Build. Learn. Repeat."_
+_Code. Build. Learn. Repeat._
